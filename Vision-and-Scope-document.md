@@ -23,28 +23,35 @@
 
 
 
-Vision and Scope document
+## Vision and Scope document
 
-Vision: 
+<ins>Vision:</ins> 
+
 Vefforrit sem að heldur utan um útgjöld notenda svo notendur geti haft betri hugmynd um hvar helstu útgjaldaliðir hans eru og hvar hann getur minnkað eyðslu. 
 
-Vision statement
+<ins>Vision statement</ins>
+
 Gjaldbrot er bókhaldsforrit fyrir almenna neytendur sem vilja setja sér sparnaðarmarkmið. Gjaldbrot kynnir auðvelda leið til að setja sér markmið og veitir skýrar myndrænar upplýsingar um eyðslu notenda. Ólíkt núverandi lausnum er auðvelt að skilgreina ákveðna þjónustuaðila innan ákveðins útgjaldaflokks svo upplýsingarnar verða nákvæmari fyrir hvern notanda. 
 
-Tækifæri:
+<ins>Tækifæri:</ins>
+
 Sparnaðarlausn sem fólk kýs að nota fram yfir aðrar, er eftirsóknarverð fyrir fjármálastofnanir að tvennu leiti. Annars vegar sem aðdráttarkraftur fyrir nýja viðskiptavini og hins vegar að núverandi viðskiptavinir eiga meira á milli handanna sem þýðir meira lausafé sem fjármálastofnunin ræður yfir. Þess vegna erum við að leggja áherslu á að hinn almenni neytandi vilji nota lausnina okkar svo að fjármálastofnanir munu leggja fjármagn í verkefnið svo þau geti boðið viðskiptavinum sínum lausnina. 
 
-Viðskiptamarkmið:
+<ins>Viðskiptamarkmið:</ins>
+
 Lausnin á að hjálpa fólki að fá dýpri innsýn inn í fjármálin sín. Uppskipting og flokkun á útgjöldum gerir notanda jafnframt kleift að setja sér sparnaðarmarkmið, þar sem hann getur séð þegar hann hefur náð eyðslumarkmiðum fyrir sérhvern útgjaldsflokk. Þá ætti notandi að geta sett að minnsta kosti 10% af fyrrverandi eyðslu í sparnað. 
 Viðskiptamarkmið okkar eru að búa til lausn sem er ákjósanleg fyrir fjármálastofnanir sem þjónusta sem þær geta veitt viðskiptavinum sínum. 
 
-Árangursmælikvarði:
+<ins>Árangursmælikvarði:</ins>
+
 Verkefnið er vel heppnað ef  það nær til breiðs hóps notenda, um 10.000 manns á fyrsta ári og ef að minnsta kosti þriðjungur þeirra notenda nota lausnina oftar en vikulega
 
-Umfang frumútgáfu:
+<ins>Umfang frumútgáfu:</ins>
+
 Frumútgáfa á að gera notendum kleift að búa til aðgangsreikning. Grunnvirkni felur í sér að notandi skilgreinir hvaða fyrirtæki tilheyra hverjum útgjaldaflokki, notandi skráir inn færslur og notandi getur beðið um mánaðarlegt niðurbrot á eyðslu sinni. Notandi þarf jafnframt að geta lagfært rangar færslur eða eytt þeim.
 
-Umfang síðari útgáfna:
+<ins>Umfang síðari útgáfna:</ins>
+
 Langsótt virkni væri að notandi geti tengt aðganginn sinn við greiðslukort svo að útgjöld skráist sjálfkrafa í kerfið. Þessi virkni mun mæta algjörum afgangi í verkefninu. Raunsærri virkni sem stefnt verður að er að notandi getur skilgreint eigin útgjaldaflokk og getur borið saman eyðslu milli mánaða.
 
 
@@ -89,13 +96,12 @@ Langsótt virkni væri að notandi geti tengt aðganginn sinn við greiðslukort
       - d) Kerfið vistar upplýsingarnar
       - e) Skref 2-5 eru endurtekin þar til notandi hefur skráð allar greiðslur
 9. Viðbætur/Frábrugðin atburðarrás:
-	Notandi skráir upplýsingar sem kerfið telur ekki trúverðugar
-	Kerfið biður notandann um að staðfesta upplýsingarnar
+      - Notandi skráir upplýsingar sem kerfið telur ekki trúverðugar Kerfið biður notandann um að staðfesta upplýsingarnar
 10. Sérstakar þarfir:  
-Tíminn sem tekur kerfið að setja inn færslu skal ekki nema meira en 5 sekúndum, þar sem notandi gæti haft margar færslur
-Kerfið gerir grunna athugun á trúverðuleika gagnanna.
+    - Tíminn sem tekur kerfið að setja inn færslu skal ekki nema meira en 5 sekúndum, þar sem notandi gæti haft margar færslur
+    - Kerfið gerir grunna athugun á trúverðuleika gagnanna.
 11. Frábrigði á tækni og gögnum: 
-	Tenging við greiðslukort er mun notendavænni að því leiti að hún krefst minni íhlutunar frá notenda, en það er tækni sem við munum ekki skoða í frumútgáfu Gjaldbrots.
+	- Tenging við greiðslukort er mun notendavænni að því leiti að hún krefst minni íhlutunar frá notenda, en það er tækni sem við munum ekki skoða í frumútgáfu Gjaldbrots.
 
 
 
